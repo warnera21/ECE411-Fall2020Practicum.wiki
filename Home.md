@@ -1,14 +1,12 @@
 # Welcome to the ECE-411 2020 Practicum wiki!
 
 ## Project Team Members - 
-Anthony Warner & Hamed AlSaeghi
+Anthony Warner & Josh Pradera & 
 
 ## Possible Ideas -
 * RFID Door Lock
-  - 
-* 
-  - 
-  - 
+* Facial recognition using a camera and OpenCV with raspberry pi as a separate board.
+* Fingerprint sensor Door Lock
+* Using two RFID cards to keep track of who comes in and out and how many times.
 
 ## Idea Chosen-
-
