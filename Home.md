@@ -1,7 +1,7 @@
 # Welcome to the ECE-411 2020 Practicum wiki!
 
 ## Project Team Members - 
-Anthony Warner & Josh Pradera & 
+Anthony Warner & Josh Pradera & Tamarr Stigler & Hamed AlSaeghi
 
 ## Possible Ideas -
 * RFID Door Lock
@@ -10,3 +10,4 @@ Anthony Warner & Josh Pradera &
 * Using two RFID cards to keep track of who comes in and out and how many times.
 
 ## Idea Chosen-
+Use of RFID and camera with openCV to unlock the door 
