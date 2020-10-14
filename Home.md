@@ -5,13 +5,13 @@ Anthony Warner & Josh Pradera & Tamarr Stigler & Hamed AlSaeghi
 
 ## Possible Ideas -
 * RFID Door Lock with facial recognition 
-  - Facial recognition using a camera and OpenCV with raspberry pi as a separate board.
+  - The objective of this project is to use facial recognition using a camera and OpenCV with raspberry pi as a separate board. The camera will be a good source to scan the user's face. OpenCV is known as the Open Source computer vision. 
 
 * Fingerprint sensor Door Lock
-  - Fingerprint sensor to give a person access to open the door.
+  - The objective of this project is to use a fingerprint sensor to give a person access to open the door.
 
 * RFID counter
-  - Using two RFID cards to keep track of who comes in and out and how many times.
+  - The objective of this project is using two RFID cards to keep track of who comes in and out and how many times.
 
 ## Idea Chosen-
-Use of RFID and camera with openCV to unlock the door. The use of two RFID card will allow creating a counter to determine how many times people come in and out of the building.
+The idea we decided to chose is the use of RFID facial recognition and camera with openCV to unlock the door. The use of two RFID card will allow creating a counter to determine how many times people come in and out of the building.
